@@ -78,6 +78,15 @@
     li { margin-bottom: 10px; color: var(--text-muted); }
     li::marker { color: var(--primary); }
     li strong { color: var(--text-main); }
+    .teaching-term { margin: 8px 0; border: 1px solid var(--border); border-radius: 12px; }
+    .teaching-term summary { padding: 10px 14px; cursor: pointer; font-weight: 600; color: var(--primary); }
+    .teaching-term summary:hover, .teaching-term[open] summary { background: #f0f5f5; border-radius: 11px; }
+    .teaching-term summary span { margin-left: 8px; color: var(--text-muted); font-size: .85rem; font-weight: 400; }
+    .teaching-term dl { margin: 0; padding: 0 14px; }
+    .teaching-term dl div { padding: 8px 0; }
+    .teaching-term dl div + div { border-top: 1px solid var(--border); }
+    .teaching-term dt { font-weight: 600; }
+    .teaching-term dd { margin: 0; color: var(--text-muted); font-size: .9rem; }
     @media (max-width: 600px) {
       .profile {
         grid-template-columns: minmax(0, 1fr);
@@ -182,22 +191,28 @@
       <strong>Teaching Assistant</strong> at Sharif University of Technology.
       Led problem-solving sessions, held office hours, and assisted with grading.
     </p>
-    <h3>Fall 2026</h3>
-    <ul>
-      <li><strong>Mathematical Analysis I:</strong> Dr. Alireza Ranjbar-Motlagh</li>
-      <li><strong>Complex Analysis I:</strong> Dr. Alireza Bahraini</li>
-      <li><strong>Abstract Algebra I:</strong> Dr. Milad Poursoltani</li>
-      <li><strong>Linear Algebra:</strong> Dr. Masoud Bayrami Aminlouee and Dr. Amin Talebi</li>
-      <li><strong>Elementary Differential Geometry:</strong> Dr. Hamid Reza Fanai</li>
-    </ul>
-    <h3>Spring 2026</h3>
-    <ul>
-      <li><strong>Linear Algebra:</strong> Dr. Alireza Ranjbar-Motlagh</li>
-    </ul>
-    <h3>Fall 2025</h3>
-    <ul>
-      <li><strong>Mathematical Analysis I:</strong> Mohammad Ghiasi (PhD student) and Dr. Alireza Bahraini</li>
-    </ul>
+    <details class="teaching-term">
+      <summary>Fall 2026 <span>5 courses</span></summary>
+      <dl>
+        <div><dt>Mathematical Analysis I</dt><dd>Dr. Alireza Ranjbar-Motlagh</dd></div>
+        <div><dt>Complex Analysis I</dt><dd>Dr. Alireza Bahraini</dd></div>
+        <div><dt>Abstract Algebra I</dt><dd>Dr. Milad Poursoltani</dd></div>
+        <div><dt>Linear Algebra</dt><dd>Dr. Masoud Bayrami Aminlouee and Dr. Amin Talebi</dd></div>
+        <div><dt>Elementary Differential Geometry</dt><dd>Dr. Hamid Reza Fanai</dd></div>
+      </dl>
+    </details>
+    <details class="teaching-term">
+      <summary>Spring 2026 <span>1 course</span></summary>
+      <dl>
+        <div><dt>Linear Algebra</dt><dd>Dr. Alireza Ranjbar-Motlagh</dd></div>
+      </dl>
+    </details>
+    <details class="teaching-term">
+      <summary>Fall 2025 <span>1 course</span></summary>
+      <dl>
+        <div><dt>Mathematical Analysis I</dt><dd>Mohammad Ghiasi (PhD student) and Dr. Alireza Bahraini</dd></div>
+      </dl>
+    </details>
 
     <h2>Honors</h2>
     <ul>
